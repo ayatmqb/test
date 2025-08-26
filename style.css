@@ -1,0 +1,47 @@
+section{
+    display: flex;
+    text-align: left;
+    align-items: center;
+    justify-content: space-around;
+    border-style: solid;
+    background-color:rgb(255, 0, 225);
+}
+body{
+    text-align: center;
+    color: blue;
+    background-color: rgb(13, 226, 31);
+    height: 20px
+}
+ul{
+    display: inline;
+    text-align: left;
+    align-items: right;
+    margin-right: 30px;
+    height: 200px;
+    width: 200px;
+    
+}
+
+.facts{
+    display: flex;
+    margin-bottom: 50px;
+}
+
+
+
+img{
+    max-height: 250px;
+    margin-top: 20px;
+    border-style: solid;
+    border-color: black;
+    border-top: 50px;
+    border-bottom: 50px;
+
+}
+
+
+
+
+
+
+
